@@ -1,0 +1,123 @@
+# Indian household, hotels, hospitals, hostels and public buildings
+charpai
+floor mattress
+mosquito net
+steel water pot
+tiffin carrier
+pressure cooker
+steel plate
+steel glass
+steel storage trunk
+plastic stool
+plastic water drum
+overhead water tank
+water tap stand
+water cooler bottle
+traditional floor broom
+folding cot
+clothesline
+wall-mounted shoe rack
+washroom floor drain
+room number sign
+reception desk bell
+luggage trolley
+housekeeping cart
+bunk bed ladder
+medical stretcher
+hospital bed rail
+IV stand
+walking cane
+crutch
+portable commode
+medical trolley
+patient privacy curtain
+hospital waste bin
+wall-mounted sanitizer dispenser
+
+# Narrow lanes, markets, transit and farms
+narrow alley
+unpaved road
+dirt track
+farm track
+rickshaw stand
+cycle rickshaw
+motorcycle taxi
+shared jeep
+tractor trailer
+bullock cart
+handcart
+mobile food stall
+tea stall
+produce crate
+market canopy
+roadside tarpaulin
+school bus
+bicycle with passenger seat
+farm sprayer
+plough
+rainwater channel
+irrigation channel
+irrigation pipe
+hay bale
+farm gate
+barbed wire fence
+field bund
+
+# Animals, people and distinct toys
+child
+house mouse
+rat
+kitten
+puppy
+buffalo
+calf
+donkey
+camel
+pig
+rooster
+duck
+animal crate
+toy car
+toy truck
+toy train
+toy blocks
+toy drum
+toy kitchen
+doll
+teddy bear
+kite
+marbles
+cricket bat
+cricket ball
+rubber duck
+toy tricycle
+toy scooter
+playground swing
+playground slide
+
+# Waste, construction and surfaces for visual review
+garbage pile
+garbage sack
+litter on ground
+overflowing trash bin
+food waste
+animal droppings
+sewage overflow
+open sewer
+exposed manhole rim
+uncovered roadside drain
+concrete rubble
+wet cement
+cement bag
+pile of bricks
+sand pile
+construction aggregate
+stack of paving slabs
+reinforcement bars
+scaffolding
+temporary wooden ramp
+unmarked speed breaker
+partially submerged curb
+loose manhole cover
+exposed concrete edge
+deep muddy rut

@@ -1,0 +1,303 @@
+# Architecture and public interiors
+wall
+floor
+ceiling
+pillar
+glass partition
+sliding glass door
+revolving door
+turnstile
+escalator
+balcony
+fence
+gate
+guardrail
+reception counter
+shop shelf
+tactile paving
+public bench
+ticket machine
+vending machine
+water fountain
+lift button
+exit sign
+restroom sign
+ramp landing
+stairs landing
+fire extinguisher
+fire alarm
+mirror
+dresser
+wardrobe
+nightstand
+curtain
+picture frame
+laundry basket
+ceiling light
+shelf
+mattress
+washing machine
+toilet
+bathtub
+shower
+soap dispenser
+clothes rack
+drying rack
+
+# Street infrastructure and terrain
+traffic light
+stop sign
+street sign
+street lamp
+utility pole
+fire hydrant
+bollard
+bus stop shelter
+parking meter
+parking barrier
+traffic island
+median
+driveway
+drain grate
+manhole cover
+cracked pavement
+broken curb
+uneven paving
+loose gravel
+mud
+sand
+soil mound
+construction trench
+temporary fencing
+construction debris
+loose bricks
+fallen tree branch
+tree
+tree root
+shrub
+hedge
+garden bed
+grassy verge
+retaining wall
+ditch
+open excavation
+snow pile
+ice patch
+
+# Transport and people
+van
+taxi
+delivery truck
+tractor
+trailer
+train
+tram
+scooter
+electric scooter
+wheelchair
+walker
+stroller
+shopping cart
+bicycle rack
+dog
+cat
+cow
+horse
+bird
+monkey
+
+# Small or portable objects
+helmet
+bag of groceries
+plastic bag
+paper bag
+package
+bucket
+broom
+mop
+ladder
+folding chair
+toolbox
+tool cart
+construction equipment
+wheelbarrow
+hose
+extension cord
+rope
+chain
+shoe rack
+umbrella stand
+coat rack
+sign stand
+water bottle
+tin can
+plastic cup
+food container
+broken glass
+discarded paper
+toy
+ball
+book
+phone
+laptop
+computer monitor
+keyboard
+computer mouse
+fan
+air conditioner
+vacuum cleaner
+floor mat
+glass panel
+
+# Home, bathroom, and desk
+remote control
+power strip
+wall socket
+electrical plug
+charger
+light switch
+wall thermostat
+door handle
+door lock
+blind
+window screen
+bed rail
+ironing board
+steam iron
+wall clock
+alarm clock
+digital scale
+tissue box
+toilet paper roll
+wash basin
+toothbrush
+towel rack
+shower curtain
+shower drain
+floor squeegee
+portable heater
+humidifier
+printer
+paper shredder
+headphones
+notebook
+pen
+scissors
+glasses case
+reading glasses
+set of keys
+water jug
+thermos
+lunch box
+spoon
+fork
+frying pan
+cooking pot
+spatula
+colander
+knife block
+hand mixer
+dish towel on a rail
+measuring cup
+toaster
+rice cooker
+blender
+dish rack
+dishwasher
+cutlery drawer
+water dispenser
+gas cylinder
+table fan
+
+# Entrances, shopping, and work spaces
+wheelchair-accessible push button
+door intercom
+garage door
+rolling shutter
+automatic sliding door
+elevator control panel
+elevator call button
+elevator floor display
+platform screen door
+fare gate
+station clock
+queue barrier
+service counter
+cash register
+payment terminal
+shopping basket
+produce display
+refrigerated display case
+storefront awning
+mailbox
+freestanding whiteboard
+bulletin board
+meeting table
+filing cabinet
+water cooler
+first aid kit
+wheelchair ramp railing
+warning sign
+wet floor sign
+
+# Streets, transport, and grounds
+street vendor cart
+pushcart
+pedestrian signal
+pedestrian refuge island
+separate bicycle lane
+driveway apron
+covered walkway
+roadside kiosk
+road sign gantry
+temporary metal walkway
+speed limit sign
+traffic barricade
+flashing roadwork beacon
+parking space wheel stop
+bridge railing
+platform edge
+railway tracks
+railway crossing gate
+bus boarding step
+bus shelter bench
+minibus
+electric rickshaw
+pickup truck
+dump truck
+street sweeper
+garbage truck
+ambulance
+fire engine
+police car
+mobile crane
+excavator
+forklift
+delivery trolley
+detached vehicle tire
+wooden pallet
+stacked crates
+sandbags
+garden planter
+lawn sprinkler
+fallen leaves
+bird feeder
+goat
+sheep
+chicken
+
+# Surface and obstruction candidates for visual evaluation
+standing water on steps
+water flowing across road
+open utility trench
+missing drain cover
+raised paving slab
+sunken paving slab
+damaged stair tread
+broken handrail
+low overhead beam
+overhanging tree branch
+low hanging wire
+debris on stairs
+fallen sign
+fallen traffic cone

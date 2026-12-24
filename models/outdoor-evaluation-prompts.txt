@@ -1,0 +1,29 @@
+road
+sidewalk
+curb
+curb ramp
+pedestrian crossing
+car
+truck
+bus
+motorcycle
+auto rickshaw
+bicycle
+person
+traffic cone
+road barrier
+roadworks
+pothole
+speed bump
+puddle
+flooded road
+open gutter
+storm drain
+open manhole
+corridor
+doorway
+elevator door
+staircase
+step
+ramp
+handrail
