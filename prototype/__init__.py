@@ -1,0 +1,1 @@
+"""Drishti recorded-video prototype."""

@@ -1,0 +1,3 @@
+opencv-python==4.12.0.88
+ultralytics==8.4.250
+pywin32>=308; platform_system == "Windows"

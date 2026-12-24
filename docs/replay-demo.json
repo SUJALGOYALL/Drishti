@@ -1,0 +1,14 @@
+{
+  "clips": [
+    {
+      "id": "bus-photo-pan",
+      "route": "bus-photo-demo",
+      "split": "demo",
+      "run": "../runs/replay-gvyplzpf",
+      "events": [
+        {"id": "bus-in-center", "label": "bus", "sector": "center", "start": 0, "deadline": 1, "end": 3},
+        {"id": "people-on-left", "label": "person", "sector": "left", "start": 0, "deadline": 1, "end": 3}
+      ]
+    }
+  ]
+}
