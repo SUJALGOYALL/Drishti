@@ -1,0 +1,49 @@
+# Generated files and environments
+.venv/
+.cache/
+.benchmarks/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+runs/
+tmp/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Videos, sound, dataset archives and point clouds are local inputs or outputs.
+*.mp4
+*.m4v
+*.webm
+*.mkv
+*.avi
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.zip
+*.tar
+*.tgz
+*.gz
+*.7z
+*.ply
+*.glb
+/clips/**
+!/clips/**/
+!/clips/**/README.md
+!/clips/SOURCES.md
+!/clips/**/manifest.json
+!/clips/**/*LICENSE*.txt
+/clips/dashboard-imports/
+
+# Track model setup instructions and vocabulary lists only.
+/models/**
+!/models/**/
+!/models/README.md
+!/models/*-prompts.txt
