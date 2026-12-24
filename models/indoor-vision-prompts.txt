@@ -1,0 +1,40 @@
+chair
+couch
+coffee table
+dining table
+fireplace
+television
+cabinet
+kitchen island
+door
+doorway
+staircase
+window
+rug
+pillow
+vase
+person
+backpack
+suitcase
+umbrella
+bottle
+towel
+blanket
+shirt
+coat
+hanging clothes
+clothes hanger
+doormat
+shoe
+slipper
+handbag
+side table
+desk
+stool
+bed
+lamp
+plant
+power cable
+threshold
+box
+trash bin
