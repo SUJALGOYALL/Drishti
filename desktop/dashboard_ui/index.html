@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Drishti | Capture dashboard</title>
+  <link rel="stylesheet" href="/dashboard.css">
+  <script defer src="/dashboard.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-icon" aria-hidden="true"><i></i></span><span>Drishti</span></div>
+  <span class="top-label">Capture dashboard</span>
+  <span class="connection"><i></i><span id="connection">Connecting</span></span>
+</header>
+<main>
+  <section class="intro">
+    <div><h1>Scene capture</h1><p>Run a camera or replay a saved clip and inspect what Drishti sees.</p></div>
+    <div class="status" id="run-status" data-state="idle" role="status"><i></i><span id="state-name">Ready</span></div>
+  </section>
+
+  <form class="controls panel" id="capture-form">
+    <fieldset class="source-toggle" aria-label="Input source">
+      <label><input type="radio" name="mode" value="replay" checked><span>Video replay</span></label>
+      <label><input type="radio" name="mode" value="camera"><span>Live camera</span></label>
+    </fieldset>
+    <div class="source-fields" id="replay-fields">
+      <label class="sr-only" for="clip">Local video</label>
+      <select id="clip" aria-label="Local video"></select>
+      <label class="button secondary import" id="import-label">Add video<input id="import" type="file" accept="video/*,.mkv,.avi,.mov,.m4v"></label>
+    </div>
+    <div class="source-fields" id="camera-fields" hidden>
+      <label for="camera">Camera index</label><input id="camera" type="number" min="0" max="99" value="0">
+      <label class="check"><input id="record" type="checkbox" checked> Save recording</label>
+    </div>
+    <div class="control-actions">
+      <button type="submit" class="primary" id="start">Play replay</button>
+      <button type="button" id="stop" disabled>Stop</button>
+    </div>
+  </form>
+  <div class="config">
+    <label class="check"><input id="voice" type="checkbox" checked> Spoken descriptions</label>
+    <label class="check"><input id="ai" type="checkbox"> Local AI summaries</label>
+    <span id="ai-state"></span>
+    <button class="text-button" type="button" id="test-voice">Test voice</button>
+  </div>
+  <p class="feedback" id="feedback" role="status" hidden></p>
+
+  <div class="workspace">
+    <div class="main-column">
+      <section class="panel feed-panel" aria-labelledby="preview-title">
+        <div class="panel-header"><h2 id="preview-title">Camera view</h2><button id="frame-mode" class="small" type="button" disabled>Depth frame</button></div>
+        <div class="preview" id="preview">
+          <img id="picture" alt="Drishti camera preview" hidden>
+          <div id="placeholder">
+            <div class="viewfinder" aria-hidden="true"></div>
+            <strong>Preview appears here</strong>
+            <p>Play the selected clip or switch to Live camera.</p>
+          </div>
+          <span id="frame-tag" class="view-tag" hidden></span>
+        </div>
+        <div class="timeline"><progress id="progress" value="0" max="1" aria-label="Replay progress"></progress>
+          <div><span id="now">00:00.0</span><span id="source-name">Local input</span><span id="duration">—</span></div>
+        </div>
+      </section>
+      <section class="panel speech-panel" aria-labelledby="speech-title">
+        <div class="panel-header"><h2 id="speech-title">Narration</h2><span id="speech-provider" class="muted"></span></div>
+        <p id="narration">Descriptions will appear as Drishti observes the scene.</p>
+        <small id="voice-status" aria-live="polite"></small>
+        <div id="overview" hidden><small id="overview-label"></small><p id="overview-text"></p></div>
+      </section>
+    </div>
+
+    <aside class="main-column">
+      <section class="panel observations" aria-labelledby="observations-title">
+        <div class="panel-header"><h2 id="observations-title">Scene observations</h2><span id="scene-time" class="muted">—</span></div>
+        <div class="scene-meta" id="geometry-status">Waiting for a depth sample</div>
+        <div class="tabs" role="tablist" aria-label="Scene data">
+          <button id="objects-tab" role="tab" type="button" aria-selected="true" aria-controls="objects-panel">Objects</button>
+          <button id="pairs-tab" role="tab" type="button" aria-selected="false" aria-controls="pairs-panel">Relations</button>
+          <button id="json-tab" role="tab" type="button" aria-selected="false" aria-controls="json-panel">Scene JSON</button>
+        </div>
+        <div id="objects-panel" role="tabpanel" aria-labelledby="objects-tab">
+          <div class="table-scroll"><table><thead><tr><th>Object</th><th>Direction</th><th>Range</th><th>XYZ (m)</th></tr></thead>
+            <tbody id="objects"><tr><td colspan="4" class="empty">Objects will appear during capture.</td></tr></tbody></table></div>
+          <form id="range-form" class="range-form">
+            <label for="target" class="sr-only">Object to measure</label><select id="target"><option>Select an object</option></select>
+            <label class="sr-only" for="measured">Measured distance in meters</label>
+            <input id="measured" type="number" min="0.1" max="30" step="0.01" placeholder="Tape distance (m)">
+            <button id="log-range" type="submit" class="small" disabled>Log check</button>
+          </form>
+          <small id="range-result" aria-live="polite"></small>
+        </div>
+        <div id="pairs-panel" role="tabpanel" aria-labelledby="pairs-tab" hidden>
+          <div class="table-scroll"><table><thead><tr><th>Object pair</th><th>Separation</th><th>Offset XYZ (m)</th></tr></thead>
+            <tbody id="pairs"><tr><td colspan="3" class="empty">Pairs will appear once two objects are detected.</td></tr></tbody></table></div>
+        </div>
+        <div id="json-panel" role="tabpanel" aria-labelledby="json-tab" hidden>
+          <button id="copy-json" type="button" class="small">Copy scene JSON</button>
+          <pre id="data">Waiting for a scene record.</pre>
+        </div>
+      </section>
+
+      <section class="panel diagnostics" aria-labelledby="diagnostics-title">
+        <div class="panel-header"><h2 id="diagnostics-title">Run measurements</h2></div>
+        <dl>
+          <div><dt>Analysis samples</dt><dd id="analysis-count">—</dd></div>
+          <div><dt>Depth samples</dt><dd id="depth-count">—</dd></div>
+          <div><dt>Capture → scene <small>(P95)</small></dt><dd id="scene-latency">—</dd></div>
+          <div><dt>Capture → speech event <small>(P95)</small></dt><dd id="speech-latency">—</dd></div>
+        </dl>
+        <div id="downloads" class="downloads" hidden>
+          <a id="download-events">Scene log</a><a id="download-summary">Run summary</a>
+          <a id="download-video" hidden>Recording</a>
+        </div>
+      </section>
+    </aside>
+  </div>
+</main>
+</body>
+</html>
